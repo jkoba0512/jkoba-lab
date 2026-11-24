@@ -106,27 +106,28 @@ sections:
           icon: hero/hand-raised
           image: selected-topics/reach-and-hold-posture-stabilization.svg
           description: |-
-            Holding an arm still is not as simple as sending a fixed command. In a
-            musculoskeletal arm with more muscles than the task needs, gravity,
-            muscle geometry, and local dynamics can turn an apparently reasonable
-            posture into an unstable equilibrium: like a pencil balanced on its tip,
-            any small deviation grows unless something actively corrects it. This
-            research uses the MyoSuite myoArm model, under an evaluation criterion
-            fixed before the experiments, to test five standard controllers that do
-            not learn: a reflex that pulls toward a set posture, the same reflex
-            stiffened by co-contraction, endpoint impedance control, gravity-
-            compensation feedforward, and exact gravity balancing that places the
-            equilibrium at the goal itself. None produces a stable near-target hold
-            — not even exact balancing. The problem is therefore not where the
-            equilibrium is placed but whether the closed-loop body can stabilize it.
-            Reach-and-hold is an unstable-dynamics stabilization problem, and that
-            points toward controllers that learn selective impedance or use
-            predictive internal models.<br><br>
+            Whether fixed-parameter feedback can hold the hand near a target depends
+            on the arm's musculoskeletal properties and the controller. In the
+            34-muscle MyoSuite myoArm, a predefined grid search found 163 settings
+            that met the near-target criteria. Selected settings also held the hand
+            through three windows of
+            18.6-second runs from nine nearby starting states. These are hand holds,
+            not exact joint-posture holds, and the tested controllers use static
+            plant information. In a transfer test, selected settings were also
+            evaluated on a 63-muscle model: 18 of 99 settings met the primary
+            criterion across all 38 joints; 89 of 99 met a prespecified secondary
+            criterion over the 20 joints shared by both models. Separate tests at
+            verified static equilibria found growing open-loop perturbations in two
+            rigid-model settings when excitation was fixed at the holding
+            activation. Together, these simulations characterize the conditions
+            where fixed-parameter feedback maintained near-target hand holding
+            across two musculoskeletal models and the open-loop mechanics in
+            selected rigid-model settings.<br><br>
             Related preprint:<br>
-            <strong>Reach-and-hold at a musculoskeletal arm posture is an
-            unstable-equilibrium stabilization problem: the limits of fixed
-            equilibrium-point and impedance controllers</strong><br>
-            DOI: <a href="https://doi.org/10.64898/2026.06.15.732510" target="_blank" rel="noopener">10.64898/2026.06.15.732510</a>
+            <strong>Fixed-parameter feedback can hold the hand near a target under
+            gravity in two musculoskeletal arm models</strong><br>
+            DOI: <a href="https://doi.org/10.64898/2026.06.15.732510" target="_blank" rel="noopener">10.64898/2026.06.15.732510</a> ·
+            <a href="https://www.biorxiv.org/content/10.64898/2026.06.15.732510v2" target="_blank" rel="noopener">bioRxiv version 2</a>
         - name: Readout adaptation and retained compensation
           icon: hero/bolt
           image: selected-topics/climbing-fiber-readout-adaptation.svg

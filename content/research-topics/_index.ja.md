@@ -47,12 +47,12 @@ sections:
           icon: hero/hand-raised
           image: selected-topics/reach-and-hold-posture-stabilization.svg
           description: |-
-            腕をある姿勢で止めておくことは、固定された命令を出すだけでは実現できません。タスクに必要な数より多くの筋をもつ筋骨格アームでは、重力、筋の幾何、局所的な力学によって、一見もっともらしい姿勢が不安定な平衡点になることがあります。鉛筆を先端で立てるように、わずかなずれも、何かが積極的に修正しなければ拡大していきます。この研究では、MyoSuite の myoArm モデルを使い、評価基準を実験前に固定したうえで、学習しない標準的な制御器を 5 種類試しました。設定した姿勢へ引き戻す反射、それを共収縮で硬くしたもの、手先のインピーダンス制御、重力補償のフィードフォワード、そして目標姿勢そのものに平衡点を置く正確な重力の釣り合いです。いずれも目標近傍で安定な保持を実現できませんでした。正確な釣り合いでさえ、です。したがって問題は、平衡点をどこに置くかではなく、閉ループの身体がそれを安定化できるかどうかにあります。腕を伸ばして止める動作は不安定な力学を安定化する問題であり、この結果は、選択的なインピーダンスを学習する制御器や、予測的な内部モデルを使う制御器へと向かう根拠になります。<br><br>
+            筋骨格アームを目標近くに保持できるかどうかは、アームの筋骨格特性とフィードバック制御器の両方に左右されます。34 筋の MyoSuite myoArm で、事前に定めた条件に基づいて設定を探索したところ、163 設定が目標近傍の基準を満たしました。選ばれた設定は、近傍の 9 つの初期状態から各 18.6 秒の試行を行い、3 つの評価区間すべてで手先を保持しました。これは手先の保持であり、関節姿勢を厳密に保つことを意味しません。また、試した制御器は静的なモデル情報を使います。設定の移植試験では、63 筋モデルでも評価し、全 38 関節を対象とする主要基準では 99 設定中 18 設定、両モデルに共通する 20 関節を対象とする事前指定の副次基準では 99 設定中 89 設定が基準を満たしました。別の試験では、確認済みの静的平衡点で保持時の筋活動を固定すると、剛体モデルの 2 設定で開ループ摂動が増大しました。これらのシミュレーションは、2 種類の筋骨格モデルで固定パラメータのフィードバックが手先を目標近くに保った条件と、選定した剛体モデル設定における開ループ力学を明らかにします。<br><br>
             関連プレプリント:<br>
-            <strong>Reach-and-hold at a musculoskeletal arm posture is an
-            unstable-equilibrium stabilization problem: the limits of fixed
-            equilibrium-point and impedance controllers</strong><br>
-            DOI: <a href="https://doi.org/10.64898/2026.06.15.732510" target="_blank" rel="noopener">10.64898/2026.06.15.732510</a>
+            <strong>Fixed-parameter feedback can hold the hand near a target under
+            gravity in two musculoskeletal arm models</strong><br>
+            DOI: <a href="https://doi.org/10.64898/2026.06.15.732510" target="_blank" rel="noopener">10.64898/2026.06.15.732510</a> ·
+            <a href="https://www.biorxiv.org/content/10.64898/2026.06.15.732510v2" target="_blank" rel="noopener">bioRxiv version 2</a>
         - name: 読み出し適応と学習後に残る補償
           icon: hero/bolt
           image: selected-topics/climbing-fiber-readout-adaptation.svg
