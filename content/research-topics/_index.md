@@ -21,6 +21,29 @@ sections:
     content:
       title: ''
       items:
+        - name: State dimension for selective forgetting
+          icon: hero/circle-stack
+          image: selected-topics/selective-forgetting-state-dimension.svg
+          description: |-
+            Recurrent models can use an input to decide how quickly stored
+            information should fade. How much state is needed to reproduce this
+            selective forgetting if the recurrent dynamics and write rule must
+            remain fixed? This preprint studies that question for a specified
+            family of selector sequences and approximation criterion. When the
+            decay rate can depend on the input, the target forgetting process can
+            be represented with a single state variable. The preprint then proves
+            a lower bound on how many state variables are needed to approximate
+            that same process when both the transition and write rules are fixed.
+            This comparison isolates the
+            representational cost of selective forgetting within this model class;
+            it does not claim a
+            lower bound for complete architectures such as Mamba or for learned
+            task performance in general.<br><br>
+            Related preprint:<br>
+            <strong>The State Dimension Required to Approximate Selective
+            Forgetting with Fixed Recurrent Dynamics</strong><br>
+            DOI: <a href="https://doi.org/10.2139/ssrn.7774139" target="_blank" rel="noopener">10.2139/ssrn.7774139</a> ·
+            <a href="https://github.com/jkoba0512/selective-forgetting-figure1" target="_blank" rel="noopener">Code</a>
         - name: Task-compatible active calibration and terminal feasibility
           icon: hero/viewfinder-circle
           image: selected-topics/terminal-controllability-active-calibration.svg

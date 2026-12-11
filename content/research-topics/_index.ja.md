@@ -19,6 +19,16 @@ sections:
     content:
       title: ''
       items:
+        - name: 選択的忘却に必要な状態次元
+          icon: hero/circle-stack
+          image: selected-topics/selective-forgetting-state-dimension.svg
+          description: |-
+            再帰モデルは、入力に応じて、保持した情報をどれくらい速く忘れるかを調整できます。減衰率を入力に応じて変えるモデルでは、対象の忘却過程を状態変数 1 個で表せます。では、遷移と書き込み規則を固定したモデルで同じ振る舞いを近似するには、状態変数がいくつ必要でしょうか。このプレプリントは、特定のセレクター系列と近似条件のもとで、その必要数の下界を示します。結果が扱うのは対象としたモデルクラスにおける表現コストであり、Mamba のようなモデル全体への下界や、一般的な学習性能についての主張ではありません。<br><br>
+            関連プレプリント:<br>
+            <strong>The State Dimension Required to Approximate Selective
+            Forgetting with Fixed Recurrent Dynamics</strong><br>
+            DOI: <a href="https://doi.org/10.2139/ssrn.7774139" target="_blank" rel="noopener">10.2139/ssrn.7774139</a> ·
+            <a href="https://github.com/jkoba0512/selective-forgetting-figure1" target="_blank" rel="noopener">Code</a>
         - name: タスクと両立する能動的校正と終端実行可能性
           icon: hero/viewfinder-circle
           image: selected-topics/terminal-controllability-active-calibration.svg
