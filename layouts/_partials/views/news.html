@@ -14,7 +14,11 @@
     <a class="hover:text-primary-600 dark:hover:text-primary-400" href="{{ $item.RelPermalink }}">{{ $item.Title }}</a>
   </h3>
 
-  {{ with $item.Params.summary | default $item.Summary }}
+{{ $summary := $item.Params.summary | default $item.Summary }}
+{{ if and (eq .language "ja") $item.Params.summary_ja }}
+  {{ $summary = $item.Params.summary_ja }}
+{{ end }}
+{{ with $summary }}
     <p class="mt-2 text-sm leading-6 text-zinc-600 dark:text-zinc-400">{{ . | plainify }}</p>
   {{ end }}
 

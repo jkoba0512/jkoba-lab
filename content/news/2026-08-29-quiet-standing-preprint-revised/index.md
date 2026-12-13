@@ -2,6 +2,7 @@
 title: "Preprint revised (v4): Reliability-dependent sensory reweighting in quiet standing"
 date: "2026-11-06T00:00:00Z"
 summary: "Version 4 adds intrinsic ankle stiffness to the fixed-point analysis and tests 115 closed-loop trials, including physical support tilts and within-trial precision switches."
+summary_ja: "第 4 版では、固定点解析に足関節の内在性剛性を加え、支持面の傾斜や試行中の精度切り替えを含む 115 回の閉ループ試行で検証しました。"
 paper_doi: "10.64898/2026.06.23.733972"
 paper_url: "https://doi.org/10.64898/2026.06.23.733972"
 authors:

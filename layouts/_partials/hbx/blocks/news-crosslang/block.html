@@ -1,6 +1,6 @@
 {{/* Project block: news list sourced from another language's site.
 
-     There are no translated blog posts, so on the Japanese pages the theme's
+     There are no translated news posts, so on the Japanese pages the theme's
      `collection` block renders nothing: it queries `site.Pages`, which Hugo
      scopes to the current language. This block reads the posts from the source
      language instead, so the Japanese home page tracks the English one
@@ -8,7 +8,7 @@
      English post, which is where the hand-maintained list pointed too.
 
      Content keys: title, source_language (default "en"), page_type
-     (default "blog"), count (default 5).
+     (default "news"), count (default 5).
 */}}
 {{ $page := .wcPage }}
 {{ $block := .wcBlock }}
@@ -21,7 +21,7 @@
 {{ $lang := "en" }}
 {{ with index $content "source_language" }}{{ $lang = printf "%v" . }}{{ end }}
 
-{{ $page_type := "blog" }}
+{{ $page_type := "news" }}
 {{ with index $content "page_type" }}{{ $page_type = printf "%v" . }}{{ end }}
 
 {{ $count := 5 }}
@@ -47,15 +47,17 @@
   {{ if $items }}
     {{ partial "views/news--start" . }}
     {{ range $items }}
-      {{ partial "views/news" (dict "item" .) }}
+      {{ partial "views/news" (dict "item" . "language" $page.Language.Lang) }}
     {{ end }}
     {{ partial "views/news--end" . }}
-    {{ with $source.GetPage $page_type }}
+    {{ with $page.Site.GetPage $page_type }}
+      {{ if ne .RelPermalink $page.RelPermalink }}
       <div class="mt-10 flex justify-center pb-5 lg:pb-8">
         <a class="relative inline-flex items-center gap-1 rounded-md border border-gray-300 bg-white px-3 py-2 pl-4 text-sm font-medium text-gray-500 hover:bg-gray-50 focus:z-20 dark:border-gray-500 dark:bg-gray-800 dark:text-gray-300" href="{{ .RelPermalink }}">
-          <span>すべてのニュースを見る</span>
+          <span>{{ if eq $page.Language.Lang "ja" }}すべてのニュースを見る{{ else }}All news{{ end }}</span>
         </a>
       </div>
+      {{ end }}
     {{ end }}
   {{ end }}
 </div>

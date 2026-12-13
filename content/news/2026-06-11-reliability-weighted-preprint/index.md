@@ -2,6 +2,7 @@
 title: "Preprint posted: Reliability-weighted target-position estimation"
 date: "2026-06-11T00:00:00Z"
 summary: "A new bioRxiv preprint on reliability-weighted target-position estimation in a musculoskeletal arm model is now available."
+summary_ja: "筋骨格アームモデルにおける、感覚の信頼性に応じた目標位置推定を扱った bioRxiv プレプリントを公開しました。"
 paper_doi: "10.64898/2026.06.08.730995"
 paper_url: "https://doi.org/10.64898/2026.06.08.730995"
 authors:

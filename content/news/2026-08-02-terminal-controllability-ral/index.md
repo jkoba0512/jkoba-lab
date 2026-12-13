@@ -2,6 +2,7 @@
 title: "Paper published: Terminal controllability in task-compatible active calibration"
 date: "2026-08-02T00:00:00Z"
 summary: "Our paper on why identifiability alone is not enough for task-compatible active calibration appears in IEEE Robotics and Automation Letters, vol. 11, no. 10, pp. 11039–11045."
+summary_ja: "同定可能性だけではタスクと両立する能動的校正に不十分である理由を示した論文が、IEEE Robotics and Automation Letters 第 11 巻第 10 号、11039–11045 頁に掲載されました。"
 paper_doi: "10.1109/LRA.2026.3719194"
 paper_url: "https://doi.org/10.1109/LRA.2026.3719194"
 authors:

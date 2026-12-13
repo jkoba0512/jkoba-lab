@@ -2,6 +2,7 @@
 title: "bioRxiv preprint revised: readout adaptation in simulated arm reaching"
 date: "2026-11-12T00:00:00Z"
 summary: "Version 4 evaluates learned torque compensation and tracking performance after online readout updates stop, comparing continuous-time, echo-state, and radial-basis features."
+summary_ja: "第 4 版では、オンラインの読み出し層更新を停止した後の学習済みトルク補償と追従性能を評価し、連続時間・エコーステート・動径基底の各特徴量を比較しています。"
 paper_doi: "10.64898/2026.06.11.731593"
 paper_url: "https://www.biorxiv.org/content/10.64898/2026.06.11.731593v4"
 authors:

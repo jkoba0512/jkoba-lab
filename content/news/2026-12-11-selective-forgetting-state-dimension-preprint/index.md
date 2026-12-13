@@ -2,6 +2,7 @@
 title: "Preprint posted: The state dimension required for selective forgetting"
 date: "2026-12-11T00:00:00Z"
 summary: "A new SSRN preprint studies the state dimension needed for fixed recurrent dynamics to approximate input-dependent selective forgetting."
+summary_ja: "入力に応じて忘却率が変わる過程を、遷移則と書き込み則が固定された再帰モデルで近似するために必要な状態次元を調べた、SSRN プレプリントを公開しました。"
 paper_doi: "10.2139/ssrn.7774139"
 paper_url: "https://doi.org/10.2139/ssrn.7774139"
 authors:

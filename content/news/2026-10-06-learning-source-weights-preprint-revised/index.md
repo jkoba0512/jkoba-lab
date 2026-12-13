@@ -2,6 +2,7 @@
 title: "Preprint revised: Learning source weights for target-position estimation"
 date: "2026-10-06T00:00:00Z"
 summary: "Version 2 compares learned fixed weights with an input-dependent rule: recalibration explains much of the improvement, while input-dependent weighting offers an additional benefit with occasional large measurement errors."
+summary_ja: "第 2 版では、学習した固定重みと入力依存の重み付け則を比較しました。改善の多くは再校正で説明できる一方、入力依存の重み付けには、測定誤差が大きい場合に追加の効果が見られました。"
 paper_doi: "10.64898/2026.06.08.730995"
 paper_url: "https://doi.org/10.64898/2026.06.08.730995"
 authors:

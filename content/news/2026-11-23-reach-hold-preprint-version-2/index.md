@@ -2,6 +2,7 @@
 title: "Preprint revised (v2): Fixed-parameter feedback can hold the hand near a target"
 date: "2026-11-23T00:00:00Z"
 summary: "Version 2 of our bioRxiv preprint is now available, with a revised title, abstract, and results on near-target hand holding across two musculoskeletal arm models."
+summary_ja: "bioRxiv プレプリントの第 2 版を公開しました。タイトルと要旨を改訂し、2 種類の筋骨格アームモデルで目標付近の手先位置を保持する結果を追加しています。"
 paper_doi: "10.64898/2026.06.15.732510"
 paper_url: "https://www.biorxiv.org/content/10.64898/2026.06.15.732510v2"
 authors:

@@ -28,7 +28,7 @@ sections:
       title: 最近のニュース
       # 日本語版のブログ記事はないため、英語版の記事一覧をそのまま表示する。
       source_language: en
-      page_type: blog
+      page_type: news
       count: 3
 
   - block: focus-areas

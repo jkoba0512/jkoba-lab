@@ -37,7 +37,7 @@ ja:
         url: ../publications/
         weight: 50
       - name: News
-        url: ./#news
+        url: news/
         weight: 20
       - name: About
         url: about/

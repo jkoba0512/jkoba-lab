@@ -33,8 +33,12 @@ sections:
     content:
       title: Recent News
       subtitle: ''
-      page_type: blog
+      page_type: news
       count: 3
+      archive:
+        enable: true
+        text: All news
+        link: news/
       filters:
         author: ''
         category: ''
